@@ -1,0 +1,9 @@
+[project]
+name = "talk-and-discussion-generator-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit>=1.57.0",
+]
