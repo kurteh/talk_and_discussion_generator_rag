@@ -1,0 +1,15 @@
+# environment variables
+.env
+
+# vector database (Chroma)
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# virtual environments (just in case)
+.venv/
+
+# OS files
+.DS_Store

@@ -1,8 +1,8 @@
 import chromadb
 from sentence_transformers import SentenceTransformer
 
-from src.ingestion.load_docs import load_documents
-from src.ingestion.chunk import chunk_documents
+from talk_rag.ingestion.load_docs import load_documents
+from talk_rag.ingestion.chunk import chunk_documents
 
 BASE_MODEL = "BAAI/bge-small-en-v1.5"
 
@@ -36,7 +36,6 @@ def build_index():
             ids=ids
         )
 
-    print("Index built successfully.")
 
 
 if __name__ == "__main__":
